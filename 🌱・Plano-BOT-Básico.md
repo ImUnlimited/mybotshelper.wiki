@@ -1,4 +1,3 @@
-# 🌱・Plano BOT Básico
 ## ❓ O que vem incluído?
 > O plano bot básico vem incluso hosting, manutenção, foto de perfil, status e prefixo personalizados, assim como diversos comandos que serão listados abaixo.
 # 💻 Comandos incluídos
@@ -49,3 +48,17 @@ Chuta alguém que você não gosta. 😡
 
 ### ```abraço <@membro>```
 Dá um abraço quentinho em alguém! ❤️
+
+## Comandos do Discord
+
+### ```userinfo [@usuário]```
+Mostra informações de um usuário.
+
+### ```serverinfo```
+Mostra informações do servidor.
+
+### ```avatar [@usuário]```
+Mostra a foto de perfil de um usuário.
+
+### ```servericon```
+Mostra o ícone do servidor.
