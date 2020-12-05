@@ -49,7 +49,7 @@ Chuta alguém que você não gosta. 😡
 ### ```abraço <@membro>```
 Dá um abraço quentinho em alguém! ❤️
 
-## Comandos do Discord
+## 🛠️ Comandos do Discord
 
 ### ```userinfo [@usuário]```
 Mostra informações de um usuário.
