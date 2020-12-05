@@ -45,7 +45,7 @@ Dá um tapa na cara de uma pessoa chata! 😠
 Dá um beijinho em alguém querido. 😍
 
 ### ```chutar <@membro>```
-Chuta alguém que você não gosta.
+Chuta alguém que você não gosta. 😡
 
 ### ```abraço <@membro>```
 Dá um abraço quentinho em alguém! ❤️
